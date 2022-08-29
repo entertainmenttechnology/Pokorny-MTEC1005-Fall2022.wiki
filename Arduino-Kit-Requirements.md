@@ -17,7 +17,7 @@ If you find any of these items out of stock on Digikey, send me a note on Slack,
 (1) [Piezo Transducer](https://www.digikey.com/products/en?keywords=2104-TP124005-2CT-ND)       
 (1) [10k Ohm Potentiometer](https://www.digikey.com/products/en?keywords=987-1715-ND)   
 (1) [Photo Cell](https://www.digikey.com/products/en?keywords=1528-2141-ND)   
-(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/en/products/detail/adafruit-industries-llc/169/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
+(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/en/products/detail/dfrobot/SER0006/7597224) (if ordering from elsewhere, make sure solderless connector is included)    
 (1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/products/en?keywords=%091568-1512-ND)     
 (1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-12796/1568-1513-ND/5993861)      
 (4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536) (or any switches w/ similar specs)     
