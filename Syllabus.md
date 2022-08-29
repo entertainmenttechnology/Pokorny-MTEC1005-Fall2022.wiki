@@ -91,23 +91,27 @@ In order to receive disability-related academic accommodations students must fir
 The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) supports the educational, emotional and career development of City Tech students by providing opportunities for skill development, counseling and referrals that address obstacles to success. The Center is currently available to students remotely. For questions and appointments, contact the Center at counseling@citytech.cuny.edu or 718-260-5030.
 
 ## INCLUSIVITY
-**Part I. Name + Pronoun Usage **
+
+### Part I. Name + Pronoun Usage
+
 This course consists of individual work and group discussion. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
-**Part II. Inclusivity Statement **
+
+### Part II. Inclusivity Statement
+
 It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Slack at any time about any issues concerning you or with any such ideas.
 
 ## COURSE SCHEDULE / CALENDAR
 
 _The schedule and content are subject to change as needed._
 
-SESSION 1: T 08/31: WHAT IS PHYSICAL COMPUTING?
+### SESSION 1: T 08/31: WHAT IS PHYSICAL COMPUTING?
 * Introductions
 * Syllabus Review
 * Discussion of Physical Computing
 
 ***** BE SURE TO PURCHASE YOUR ELECTRONICS KIT *****
 
-SESSION 2: T 09/06: ELECTRONICS PRIMER PART 1
+### SESSION 2: T 09/06: ELECTRONICS PRIMER PART 1
 * Intro to Electricity
 * Breaking down a simple circuit
 * Working with batteries, LEDs, resistors and wires
@@ -115,7 +119,7 @@ SESSION 2: T 09/06: ELECTRONICS PRIMER PART 1
 * Circuit schematics
 * Ohm's Law: Voltage, Current, and Resistance
 
-SESSION 3: T 09/13: MAKING LIGHT WITH PHYSICAL COMPUTING
+### SESSION 3: T 09/13: MAKING LIGHT WITH PHYSICAL COMPUTING
 * Intro to Arduino microcontroller and software IDE
 * System Overview: Sensors, Actuators, and Voltage Control
 * GPIO: Analog vs Digital pins
@@ -123,50 +127,50 @@ SESSION 3: T 09/13: MAKING LIGHT WITH PHYSICAL COMPUTING
 * Building a circuit, making an LED blink
 * Programming with Arduino IDE
 
-SESSION 4: T 09/20: SENSITIVE INPUT -- DIGITAL SENSORS
+### SESSION 4: T 09/20: SENSITIVE INPUT -- DIGITAL SENSORS
 * Working with Digital Input: switches and pushbuttons
 * Pull-Down and Pull-Up Resistors
 * State changes
 
 ***** NO CLASS on 09/27 & 10/04 *****
 
-SESSION 5: T 10/11: MAKING MORE LIGHT
+### SESSION 5: T 10/11: MAKING MORE LIGHT
 * Addressing LEDs: control, pattern, and  timing
 * Beyond binary: light with PWM
 
-SESSION 6: T 10/18: SENSITIVE INPUT -- ANALOG SENSORS
+### SESSION 6: T 10/18: SENSITIVE INPUT -- ANALOG SENSORS
 * Resistors and Voltage Dividers: an in-depth look
 * Working with analog input: potentiometers and LDRs
 * Serial Data
 
-SESSION 7: T 10/25: MAKING NOISE -- ANALOG OUTPUT WITH PIEZO
+### SESSION 7: T 10/25: MAKING NOISE -- ANALOG OUTPUT WITH PIEZO
 * PWM revisited for frequency modulation
 
-SESSION 8: T 11/01: MAKING MOVEMENT PART 1
+### SESSION 8: T 11/01: MAKING MOVEMENT PART 1
 * Working with Servos pt.1
 * Working with Arduino Libraries
 
-SESSION 9: T 11/08: MAKING MOVEMENT PART 2
+### SESSION 9: T 11/08: MAKING MOVEMENT PART 2
 * Working with Servos, pt.2
 * Special topics by request
 
-SESSION 10: T 11/15: ELECTRONICS PRIMER PART 2
+### SESSION 10: T 11/15: ELECTRONICS PRIMER PART 2
 * Using a Multimeter
 * Revisiting Ohm's Law
 * Circuits in series and parallel
 
-SESSION 11: T 11/22: WORK ON FINAL PROJECTS
+### SESSION 11: T 11/22: WORK ON FINAL PROJECTS
 * Brainstorming + Ideation
 
-SESSION 12: T 11/29: WORK ON FINAL PROJECTS
+### SESSION 12: T 11/29: WORK ON FINAL PROJECTS
 * System Prototyping
 
-SESSION 13: T 12/06: WORK ON FINAL PROJECTS
+### SESSION 13: T 12/06: WORK ON FINAL PROJECTS
 * Soldering Demonstration
 * Lo-fi Fabrication
 
-SESSION 14: T 12/13: WORK ON FINAL PROJECTS
+### SESSION 14: T 12/13: WORK ON FINAL PROJECTS
 * Playtesting
 * Iteration
 
-SESSION 15: T 12/20: FINAL PROJECT PRESENTATIONS
+### SESSION 15: T 12/20: FINAL PROJECT PRESENTATIONS
