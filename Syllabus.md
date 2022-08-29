@@ -109,7 +109,7 @@ _The schedule and content are subject to change as needed._
 * Syllabus Review
 * Discussion of Physical Computing
 
-***** BE SURE TO PURCHASE YOUR ELECTRONICS KIT *****
+***** BE SURE TO PURCHASE YOUR [Electronics Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Fall2022/wiki/Arduino-Kit-Requirements) *****
 
 ### SESSION 2: T 09/06: ELECTRONICS PRIMER PART 1
 * Intro to Electricity
