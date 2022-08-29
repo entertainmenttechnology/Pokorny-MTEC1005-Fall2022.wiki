@@ -70,6 +70,7 @@ In the case of an absence, check GitHub and contact a classmate to catch up on w
 * Participation: 20%
 * Lab Projects: 50%
 * Final Project: 30%
+
 Participation will be graded out of 3 points:
 * 3 = Full: totally present, on task, and supportive of classmates throughout class.
 * 2 = Partial: late arrival or early departure; on task for some of the time.
