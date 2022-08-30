@@ -1,0 +1,21 @@
+## SESSION 01
+____
+_REMINDER: Order your Arduino Kit as soon as possible_
+
+### What is Physical Computing?
+- An interactive system that can sense and respond to the physical world
+- A "conversation" between the physical world and the computer
+- Sensors act as inputs from physical world to the interactive system
+- Actuators apply movement/feedback in the physical world, and are controlled by the interactive system
+
+### Multidisciplinary
+- Electronics (circuits & electricity)
+- Robotics (and/or Mechatronics)
+- Software (information processing)
+- Embedded Systems / Microcontrollers
+
+### Physical Computing Examples
+- [Senster - Edward Ihnatowicz](https://www.youtube.com/watch?v=1jDt5unArNk)
+- [Drake Brockman]( http://www.drake-brockman.com.au)
+- [PLAY - Urs Fischer]( https://gagosian.com/exhibitions/2018/urs-fischer-play/)
+
