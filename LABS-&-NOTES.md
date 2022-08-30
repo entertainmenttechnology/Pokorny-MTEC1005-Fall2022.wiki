@@ -8,7 +8,7 @@ ____
 - Sensors act as inputs from physical world to the interactive system
 - Actuators apply movement/feedback in the physical world, and are controlled by the interactive system
 
-### Multidisciplinary
+**Multidisciplinary**
 - Electronics (circuits & electricity)
 - Robotics (servos, motors)
 - Software (information processing)
