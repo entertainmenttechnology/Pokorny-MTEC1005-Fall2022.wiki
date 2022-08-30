@@ -12,7 +12,7 @@ ____
 - Electronics (circuits & electricity)
 - Robotics (servos, motors)
 - Software (information processing)
-- Embedded Systems / Microcontrollers
+- Embedded Systems / Microcontrollers (Arduino)
 
 ### Physical Computing Examples
 - [Senster - Edward Ihnatowicz](https://www.youtube.com/watch?v=1jDt5unArNk)
