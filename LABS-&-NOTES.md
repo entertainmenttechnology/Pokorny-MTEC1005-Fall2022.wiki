@@ -18,4 +18,10 @@ ____
 - [Senster - Edward Ihnatowicz](https://www.youtube.com/watch?v=1jDt5unArNk)
 - [Drake Brockman]( http://www.drake-brockman.com.au)
 - [PLAY - Urs Fischer]( https://gagosian.com/exhibitions/2018/urs-fischer-play/)
-
+- [Daniel Rosen]( https://vimeo.com/27489891)
+- [MANUS](https://atonaton.com/manus)
+- [Can’t Help Myself - Sun Yuan ](https://www.youtube.com/watch?v=ZS4Bpr2BgnE)
+- [Botanicus Interactus](https://www.youtube.com/watch?v=EcRSKEIucjk)
+- [Instruo Scion](https://www.youtube.com/watch?v=_7I71arlCRs)
+- [Roach Robot](https://www.youtube.com/watch?v=7mTb7LYj7KE)
+____
