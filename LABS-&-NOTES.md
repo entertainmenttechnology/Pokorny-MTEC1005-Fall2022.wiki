@@ -1,6 +1,6 @@
 ## SESSION 01
 ____
-**_REMINDER: Order your Arduino Kit as soon as possible_**
+**_REMINDER: Order your [Arduino Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Fall2022/wiki/Arduino-Kit-Requirements) as soon as possible_**
 
 ### What is Physical Computing?
 - An interactive system that can sense and respond to the physical world
