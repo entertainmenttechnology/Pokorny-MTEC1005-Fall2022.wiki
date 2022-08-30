@@ -10,7 +10,7 @@ ____
 
 ### Multidisciplinary
 - Electronics (circuits & electricity)
-- Robotics (and/or Mechatronics)
+- Robotics (servos, motors)
 - Software (information processing)
 - Embedded Systems / Microcontrollers
 
