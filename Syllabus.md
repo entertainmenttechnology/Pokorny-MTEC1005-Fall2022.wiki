@@ -38,7 +38,8 @@ By the end of this course students will be able to:
 * Program the Arduino microcontroller to sense and respond to the physical environment.
 * Work with digital and analog inputs and outputs, sensors, and actuators.
 * Design and complete a prototype of an interactive physical computing interface.
-COURSE MATERIALS
+
+## COURSE MATERIALS
 * Your Arduino Kit, by week 3 of this course. See wiki for required components.
 * GitHub
 * Slack
