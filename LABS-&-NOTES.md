@@ -25,3 +25,7 @@ ____
 - [Instruo Scion](https://www.youtube.com/watch?v=_7I71arlCRs)
 - [Roach Robot](https://www.youtube.com/watch?v=7mTb7LYj7KE)
 ____
+### SESSION 02
+---
+[Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
+---
