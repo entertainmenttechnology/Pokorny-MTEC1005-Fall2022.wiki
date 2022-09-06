@@ -1,5 +1,4 @@
 ## SESSION 01
-____
 **_REMINDER: Order your [Arduino Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Fall2022/wiki/Arduino-Kit-Requirements) as soon as possible_**
 
 ### What is Physical Computing?
@@ -26,6 +25,5 @@ ____
 - [Roach Robot](https://www.youtube.com/watch?v=7mTb7LYj7KE)
 ____
 ### SESSION 02
----
-Lab - [Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
+- [Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
 ---
