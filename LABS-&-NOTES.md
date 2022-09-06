@@ -27,5 +27,5 @@ ____
 ____
 ### SESSION 02
 ---
-[Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
+Lab - [Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
 ---
