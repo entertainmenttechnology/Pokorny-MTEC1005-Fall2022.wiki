@@ -1,3 +1,4 @@
+____
 ## SESSION 01
 **_REMINDER: Order your [Arduino Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Fall2022/wiki/Arduino-Kit-Requirements) as soon as possible_**
 
@@ -26,8 +27,7 @@
 ____
 ### SESSION 02
 - [Electronics Primer](https://drive.google.com/file/d/1mVhMONGPfjd_IO-Z1pu7bndwfkLqSHEG/view?usp=sharing)
----
 ____
 ### SESSION 03
 - [Making Light](https://drive.google.com/file/d/1KgpUBdWV4ahcI70nNE8JlDhtvay-LCZe/view?usp=sharing)
----
+----
