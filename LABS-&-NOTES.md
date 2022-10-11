@@ -31,3 +31,5 @@ ____
 ### SESSION 03
 - [Making Light](https://drive.google.com/file/d/1KgpUBdWV4ahcI70nNE8JlDhtvay-LCZe/view?usp=sharing)
 ----
+### SESSION 04
+- [Digital Sensor](https://drive.google.com/file/d/1j1AdRIXZYB1F_D7_tEPk2XIn_UBHO8hv/view?usp=sharing)
