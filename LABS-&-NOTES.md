@@ -36,3 +36,9 @@ ____
 ----
 ### SESSION 05
 - [Analog Output](https://drive.google.com/file/d/1GUctz64guMGWzOMhZYehI3rnolaj_rFE/view?usp=sharing)
+----
+### SESSION 06
+- [Pull-Up/Pull-Down Resistor](https://drive.google.com/file/d/16eDUe7rWxwexWdIqHhBNC6qJbrRuvoiE/view?usp=sharing)
+----
+### SESSION 07
+- [Analog Input](https://drive.google.com/file/d/1WaMMD_MzJZzK1Sl7Qk1QNitP-FPwGbcJ/view?usp=sharing)
