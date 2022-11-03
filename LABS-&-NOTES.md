@@ -42,3 +42,6 @@ ____
 ----
 ### SESSION 07
 - [Analog Input](https://drive.google.com/file/d/1WaMMD_MzJZzK1Sl7Qk1QNitP-FPwGbcJ/view?usp=sharing)
+----
+### SESSION 08
+- [Piezo](https://drive.google.com/file/d/1HqqtyW7F8dCIx01F_vKXAB8ZgaIR3Bs6/view?usp=sharing)
